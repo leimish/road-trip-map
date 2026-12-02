@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Generated output (recreated by running main.py)
+map.html
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
