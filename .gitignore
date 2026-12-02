@@ -5,6 +5,9 @@
 __pycache__/
 *.py[cod]
 
+# pytest cache
+.pytest_cache/
+
 # Generated output (recreated by running main.py)
 map.html
 
