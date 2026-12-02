@@ -1,11 +1,13 @@
 """Build an interactive map of the road trip and open it in the browser."""
 
+import sqlite3
 import webbrowser
 from pathlib import Path
 
 import folium
 
-from stops import STOPS, Stop
+from db import DB_FILE, load_stops
+from stops import Stop
 
 OUTPUT_FILE = Path(__file__).parent / "map.html"
 
@@ -33,7 +35,11 @@ def build_map(stops: list[Stop]) -> folium.Map:
 
 
 def main() -> None:
-    trip_map = build_map(STOPS)
+    connection = sqlite3.connect(DB_FILE)
+    stops = load_stops(connection)
+    connection.close()
+
+    trip_map = build_map(stops)
     trip_map.save(OUTPUT_FILE)
     print(f"Map saved to {OUTPUT_FILE}")
     webbrowser.open(OUTPUT_FILE.resolve().as_uri())

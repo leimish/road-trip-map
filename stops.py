@@ -1,6 +1,6 @@
-"""The stops of the road trip, in travel order.
+"""What a single stop on the road trip looks like.
 
-These are example stops. Replace them with the real ones.
+The stops themselves are stored in the database (see db.py).
 """
 
 from dataclasses import dataclass
@@ -14,10 +14,3 @@ class Stop:
     lat: float
     lon: float
     description: str = ""
-
-
-STOPS = [
-    Stop("Jerusalem", 31.7767, 35.2345, "Starting point of the trip."),
-    Stop("Ein Gedi", 31.4615, 35.3880, "Hike to the waterfalls by the Dead Sea."),
-    Stop("Mitzpe Ramon", 30.6099, 34.8013, "Sunset over the Ramon Crater."),
-]
