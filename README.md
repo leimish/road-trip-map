@@ -19,4 +19,4 @@ The map is saved to `map.html` and opens in the default browser.
 
 ## Change the stops
 
-Edit the `STOPS` list in `stops.py`. Each stop has a name, latitude, longitude and description. The order of the list is the order of the route.
+Edit the `STOPS` list in `stops.py`. Each stop is a `Stop` dataclass with a name, latitude, longitude and description. The order of the list is the order of the route.
