@@ -8,7 +8,7 @@ import pytest
 from main import build_map
 from stops import Stop
 
-# Test data, kept separate from the real STOPS so the tests don't break
+# Test data, kept separate from the real stops in the database so the tests don't break
 # when the trip's stops change.
 TEST_STOPS = [
     Stop("Start", 32.0, 34.8, "First stop"),

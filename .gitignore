@@ -11,6 +11,9 @@ __pycache__/
 # Generated output (recreated by running main.py)
 map.html
 
+# Local database (recreated by running init_db.py)
+trips.db
+
 # Editor and OS files
 .vscode/
 .idea/
